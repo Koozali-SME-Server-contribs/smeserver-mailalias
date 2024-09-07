@@ -1,0 +1,123 @@
+<lexicon lang="fr">
+    <entry>
+      <base>CLICK_TO_CREATE</base>
+      <trans>Ajouter un alias de courriel</trans>
+     </entry>
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Alias de courriel : une façon de transférer des courriels sans créer d'utilisateur. </trans>
+    </entry>
+    <entry>
+        <base>CURRENT_MAILALIASES</base>
+        <trans>Alias de courriel défini actuellement</trans>
+    </entry>
+    <entry>
+        <base>MAILALIAS</base>
+        <trans>Alias de courriel</trans>
+    </entry>
+    <entry>
+        <base>DOMAINNAME</base>
+        <trans>Nom de Domaine</trans>
+    </entry>
+    <entry>
+        <base>EMAIL_DEST</base>
+        <trans>Transférer vers</trans>
+    </entry>
+    <entry>
+        <base>SELECT_ACCOUNT</base>
+        <trans>Courriel(s) à transférer vers</trans>
+    </entry>
+    <entry>
+        <base>SELECT_INTERNAL</base>
+        <trans>Réseau local seulement</trans>
+    </entry>
+    <entry>
+        <base>SELECT_DOMAIN</base>
+        <trans>Choisir un domaine</trans>
+    </entry>  
+    <entry>
+        <base>MAILALIAS_NAME</base>
+        <trans>Alias de courriel</trans>
+    </entry>  
+    <entry>
+        <base>EMAIL</base>
+        <trans>Courriel(s) à transférer vers</trans>
+    </entry>    
+    <entry>
+        <base>USER_OR_GROUP</base>
+        <trans>Utilisateur ou groupe</trans>
+    </entry>
+    <entry>
+        <base>CURRENT_PSEUDONYMS</base>
+        <trans><![CDATA[ <b>Liste actuelle des pseudonymes</b> ]]></trans>
+    </entry>
+    <entry>
+        <base>TITLE_CREATE</base>
+        <trans>Créer un alias de courriel</trans>
+    </entry>
+    <entry>
+        <base>DESC_MAILALIAS_NAME</base>
+       <trans>Merci de saisir un destinataire valide pour l'alias de courriel</trans>
+    </entry>
+    <entry>
+        <base>MODIFY_PSEUDONYM</base>
+        <trans>Modifier le pseudonyme</trans>
+    <entry>
+        <base>VALID_MAILALIAS_NAMES</base>
+        <trans><![CDATA[ L'alias de courriel ne doit contenir que des lettres minuscules, des chiffres, point, tiret et soulignement et doivent commencer par une lettre minuscule ou un chiffre. Par exemple "sales", "john.holland", "123" and "email-administrator" sont tous valides, mais "John Smith" et "Henry Miller" ne le sont pas. <p>Vous pouvez aussi créer des alias pour des comptes valides sur ce serveur. Par exemple "fred@virtualdomain.com" peut être transféré vers "mary" ( ou un autre compte valide).</p> <p> Vous pouvez envoyer vers plusieurs destinataire en les séparant par une virgule (,). </p> ]]></trans>
+    </entry>
+    <entry>
+        <base>NAME_IN_USE</base>
+        <trans>Erreur : ce nom est utilisé. Vous ne pouvez pas créer un alias de courriel avec ce nom.</trans>
+    </entry>
+    <entry>
+        <base>NOT_A_MAILALIAS</base>
+        <trans>Ce compte n'est pas un alias de courriel</trans>
+    </entry>
+
+    <entry>
+        <base>MAILALIAS_INVALID_DOMAIN</base>
+        <trans>Ce domaine n'est pas géré par votre serveur.</trans>
+    </entry>
+
+    <entry>
+        <base>MAILALIAS_INVALID_NOACCT</base>
+        <trans>Ce compte n'est pas géré par votre serveur.</trans>
+    </entry>
+
+    <entry>
+        <base>MAILALIAS_INVALID_SAMEACCT</base>
+        <trans>Un alias courriel ne peut pas pointer vers le même compte</trans>
+    </entry>
+    <entry>
+        <base>CREATE_SUCCEEDED</base>
+        <trans>Alias de courriel créé avec succès</trans>
+    </entry>
+    <entry>
+        <base>MODIFY_SUCCEEDED</base>
+        <trans>Alias de courriel modifié avec succès</trans>
+    </entry>
+    <entry>
+        <base>REMOVE_SUCCEEDED</base>
+        <trans>Alias de courriel supprimé avec succès</trans>
+    </entry>
+    <entry>
+      <base>EVERYONE</base>
+      <trans>Tout le monde</trans>
+    </entry>
+    <entry>
+      <base>ALL</base>
+      <trans>Tous les domaines</trans>
+    </entry>    
+      <entry>
+        <base>Mailalias</base>
+        <trans>Alias de courriel</trans>
+      </entry>
+      <entry>
+        <base>mailalias</base>
+        <trans>alias de courriel </trans>
+      </entry>      
+
+
+
+</entry></lexicon>

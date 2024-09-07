@@ -1,0 +1,50 @@
+#!/usr/bin/perl -w
+
+#----------------------------------------------------------------------
+# copyright (C) 1999-2005 Mitel Networks Corporation
+#		
+# This program is free software; you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation; either version 2 of the License, or
+# (at your option) any later version.
+#		
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.	See the
+# GNU General Public License for more details.
+#		
+# You should have received a copy of the GNU General Public License
+# along with this program; if not, write to the Free Software
+# Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111-1307  USA
+# 
+#----------------------------------------------------------------------
+
+package esmith;
+
+use strict;
+use Errno;
+use esmith::AccountsDB;
+use esmith::DB;
+
+my $a = esmith::AccountsDB->open_ro || die "Couldn't open accounts db\n";
+
+my $event = $ARGV [0];
+my $mailaliasName = $ARGV [1];
+
+die "Mailalias name argument missing." unless defined ($mailaliasName);
+
+my $g = $a->get($mailaliasName) ||
+		die "Mailalias $mailaliasName not found in account db";
+my $type = $g->prop('type');
+if ($type =~/^mailalias/)
+		
+{
+$mailaliasName =~ s/\./:/g;
+unlink "/var/qmail/alias/.qmail-$mailaliasName";
+unlink "/var/qmail/alias/.qmail-$mailaliasName-default";
+}
+else
+{
+die "Expected a mailalias. Got $type";
+}
+exit (0);

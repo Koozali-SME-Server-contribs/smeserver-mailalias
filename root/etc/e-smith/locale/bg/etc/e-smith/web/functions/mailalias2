@@ -1,0 +1,123 @@
+<lexicon lang="bg">
+    <entry>
+      <base>CLICK_TO_CREATE</base>
+      <trans>Добави mailalias</trans>
+     </entry>
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Mailalias: начин за препращане на поща без създаване на потребител</trans>
+    </entry>
+    <entry>
+        <base>CURRENT_MAILALIASES</base>
+        <trans>Дефинирани mailalias в момента</trans>
+    </entry>
+    <entry>
+        <base>MAILALIAS</base>
+        <trans>Mailalias</trans>
+    </entry>
+    <entry>
+        <base>DOMAINNAME</base>
+        <trans>Име на домейна</trans>
+    </entry>
+    <entry>
+        <base>EMAIL_DEST</base>
+        <trans>Препращане към</trans>
+    </entry>
+    <entry>
+        <base>SELECT_ACCOUNT</base>
+        <trans>Съобщение(я) за препращане към</trans>
+    </entry>
+    <entry>
+        <base>SELECT_INTERNAL</base>
+        <trans>Само в локалната мрежа</trans>
+    </entry>
+    <entry>
+        <base>SELECT_DOMAIN</base>
+        <trans>Изберете домейн</trans>
+    </entry>  
+    <entry>
+        <base>MAILALIAS_NAME</base>
+        <trans>Mailalias</trans>
+    </entry>  
+    <entry>
+        <base>EMAIL</base>
+        <trans>Съобщение(я) за препращане към</trans>
+    </entry>    
+    <entry>
+        <base>USER_OR_GROUP</base>
+        <trans>Потребител или група</trans>
+    </entry>
+    <entry>
+        <base>CURRENT_PSEUDONYMS</base>
+        <trans><![CDATA[<b>Текущ списък на псевдонимите</b>]]></trans>
+    </entry>
+    <entry>
+        <base>TITLE_CREATE</base>
+        <trans>Създаване на mailalias</trans>
+    </entry>
+    <entry>
+        <base>DESC_MAILALIAS_NAME</base>
+       <trans>Моля, въведете валиден получател за mailalias</trans>
+    </entry>
+    <entry>
+        <base>MODIFY_PSEUDONYM</base>
+        <trans>Промяна на псевдоним</trans>
+    <entry>
+        <base>VALID_MAILALIAS_NAMES</base>
+        <trans><![CDATA[ Mailalias трябва да съдържа само малки букви, цифри, точка, тире и долна черта и трябва да започва с малка буква или цифра. Например, "sales", "john.holland", "123" и "email-administrator" са валидни псевдоними, но "John Smith" and "Henry Miller" не са. <p>Можете също да създадете псевдоними за електронна поща за акаунти и (виртуални) домейни които са валидни в рамките на сървъра. Например, "fred@virtualdomain.com" може да бъде препратено към "mary" (или до друг валиден акаунт на потребител).</p> <p> Можете да препращате до няколко получателя, като ги разделите със запетая (,). </p> ]]></trans>
+    </entry>
+    <entry>
+        <base>NAME_IN_USE</base>
+        <trans>Грешка: Това име се ползва. Не можете да създавате mailalias с това име.</trans>
+    </entry>
+    <entry>
+        <base>NOT_A_MAILALIAS</base>
+        <trans>Този акаунт не е mailalias</trans>
+    </entry>
+
+    <entry>
+        <base>MAILALIAS_INVALID_DOMAIN</base>
+        <trans>Този домейн не се управлява от този сървър</trans>
+    </entry>
+
+    <entry>
+        <base>MAILALIAS_INVALID_NOACCT</base>
+        <trans>Този акаунт не се управлява от сървъра</trans>
+    </entry>
+
+    <entry>
+        <base>MAILALIAS_INVALID_SAMEACCT</base>
+        <trans>mailalias не може да сочи към същия акаунт</trans>
+    </entry>
+    <entry>
+        <base>CREATE_SUCCEEDED</base>
+        <trans>Успешно създаден mailalias</trans>
+    </entry>
+    <entry>
+        <base>MODIFY_SUCCEEDED</base>
+        <trans>Успешно променен mailalias</trans>
+    </entry>
+    <entry>
+        <base>REMOVE_SUCCEEDED</base>
+        <trans>Успешно премахнат mailalias</trans>
+    </entry>
+    <entry>
+      <base>EVERYONE</base>
+      <trans>Всеки</trans>
+    </entry>
+    <entry>
+      <base>ALL</base>
+      <trans>Всички домейни</trans>
+    </entry>    
+      <entry>
+        <base>Mailalias</base>
+        <trans>Mailalias</trans>
+      </entry>
+      <entry>
+        <base>mailalias</base>
+        <trans>mailalias</trans>
+      </entry>      
+
+
+
+</entry></lexicon>

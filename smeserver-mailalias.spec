@@ -5,7 +5,7 @@
 Summary: smeserver-mailalias
 %define name smeserver-mailalias
 %define version 0.1
-%define release 12
+%define release 13
 Name:                   %{name}
 Version: 		%{version}
 Release: 		%{release}%{?dist}
@@ -16,9 +16,9 @@ Source: 		%{name}-%{version}.tar.xz
 Url: 			http://smeserver.pialasse.com/
 BuildRoot:              /var/tmp/%{name}-%{version}-%{release}-buildroot
 BuildArch:		noarch
-BuildRequires:          e-smith-devtools >= 1.13.1-03
+BuildRequires: smeserver-devtools >= 1.13.1-03
 Requires:               smeserver-release >= 9.0
-Requires:               e-smith-formmagick >= 1.4.0-12
+Requires: smeserver-formmagick >= 1.4.0-12
 Provides: perl(esmith::FormMagick::Panel::mailalias)
 
 %description
@@ -47,6 +47,9 @@ rm -rf $RPM_BUILD_ROOT
 %post
 
 %changelog
+* Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 0.1-13.sme
+- Fix e-smith references in smeserver-mailalias [SME: 12732]
+
 * Sat Sep 07 2024 cvs2git.sh aka Brian Read <brianr@koozali.org> 0.1-12.sme
 - Roll up patches and move to git repo [SME: 12338]
 
